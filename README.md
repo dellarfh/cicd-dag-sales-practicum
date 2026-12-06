@@ -16,3 +16,4 @@ Studi kasus: otomatisasi validasi dan deployment definisi DAG pemrosesan data pe
 Ikuti `PANDUAN_PRAKTIKUM_CICD.md`, kecuali bagian 6 dan 10 (VM/runner) diabaikan dan bagian deployment/rollback diganti dengan `PANDUAN_DOCKER.md`.
 
 > Catatan: DAG di proyek ini adalah representasi Python yang netral-platform, bukan DAG Apache Airflow. Tujuannya mempraktikkan alur CI/CD dan pemindahan file. Integrasi dengan platform orkestrasi tertentu memerlukan penyesuaian.
+> Catatan: branch fitur untuk latihan Pull Request.
