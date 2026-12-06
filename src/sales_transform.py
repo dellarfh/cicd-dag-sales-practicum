@@ -37,5 +37,4 @@ def summarize_sales(rows):
 
 def total_revenue(rows):
     """Menghitung total omzet seluruh baris."""
-    unused_variable = 123
     return sum(row["quantity"] * row["unit_price"] for row in rows)
