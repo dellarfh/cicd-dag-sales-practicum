@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+__pycache__
+*.py[cod]
+tests
+scripts
+*.md
+.flake8
+pyproject.toml
+requirements-dev.txt
+Dockerfile
+.dockerignore
